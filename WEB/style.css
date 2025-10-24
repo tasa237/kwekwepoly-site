@@ -1,0 +1,109 @@
+/* Reset and general setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f4f7fa;
+  color: #333;
+}
+
+/* ===== Header ===== */
+header {
+  background: linear-gradient(180deg, #003366, #004080);
+  color: #fff;
+  text-align: center;
+  padding: 2em 1em;
+}
+
+.logo {
+  width: 90px;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.tagline {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* ===== Navigation ===== */
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+/* ===== Main Section ===== */
+main {
+  flex: 1;
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, #f0f0f0, #f6f7f8);
+  color: rgb(15, 14, 14);
+}
+
+main h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1em;
+}
+
+main p {
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+/* ===== Button ===== */
+button, .btn {
+  background-color: #ffcc00;
+  color: #003366;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  background-color: #e6b800;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 1.2em;
+  margin-top: auto;
+  font-size: 0.9rem;
+}
